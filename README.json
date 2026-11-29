@@ -738,11 +738,11 @@
                     "id": 793795224,
                     "language": "TypeScript",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-28T02:49:44Z",
-                    "open_issues": 722,
+                    "last_commit": "2026-11-29T14:57:04Z",
+                    "open_issues": 726,
                     "owner": "genkit-ai",
                     "repo": "genkit",
-                    "stars": 6639,
+                    "stars": 6649,
                     "topics": [
                       "agents",
                       "ai",
@@ -1494,11 +1494,11 @@
             "id": 793795224,
             "language": "TypeScript",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-28T02:49:44Z",
-            "open_issues": 722,
+            "last_commit": "2026-11-29T14:57:04Z",
+            "open_issues": 726,
             "owner": "genkit-ai",
             "repo": "genkit",
-            "stars": 6639,
+            "stars": 6649,
             "topics": [
               "agents",
               "ai",
@@ -1559,7 +1559,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T22:11:08.578Z",
+    "last_updated": "2026-11-29T22:12:28.690Z",
     "original_repository_info": {
       "archived": false,
       "description": "🔥 List of Genkit talks, plugins, tools, examples & articles! Contributions welcome!",
